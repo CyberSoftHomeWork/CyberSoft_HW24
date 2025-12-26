@@ -1,0 +1,137 @@
+/* _content/CyberSofHW_24W/Components/ModalWallet.razor.rz.scp.css */
+.backdrop[b-xgrrhrva8l] {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal[b-xgrrhrva8l] {
+    width: 300px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.modal h3[b-xgrrhrva8l] {
+    margin-top: 0;
+    color: black;
+}
+
+.modal input[b-xgrrhrva8l] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+}
+
+.actions[b-xgrrhrva8l] {
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn[b-xgrrhrva8l] {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.ok[b-xgrrhrva8l] {
+    background: #2ecc71;
+    color: white;
+}
+
+.cancel[b-xgrrhrva8l] {
+    background: #ccc;
+}
+/* _content/CyberSofHW_24W/Pages/Index.razor.rz.scp.css */
+.wallet[b-0bgazf4o4v] {
+    width: 420px;
+    margin: 40px auto;
+    background: #1f242b;
+    border-radius: 10px;
+    color: white;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .35);
+}
+
+.wallet-header[b-0bgazf4o4v] {
+    text-align: center;
+    padding: 25px;
+}
+
+.wallet-header h2[b-0bgazf4o4v] {
+    margin-bottom: 10px;
+}
+
+.balance[b-0bgazf4o4v] {
+    font-size: 30px;
+    color: #f1c40f;
+    font-weight: bold;
+}
+
+.subtitle[b-0bgazf4o4v] {
+    font-size: 13px;
+    opacity: .7;
+}
+
+.actions[b-0bgazf4o4v] {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.btn[b-0bgazf4o4v] {
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.deposit[b-0bgazf4o4v] {
+    background: #2ecc71;
+}
+
+.withdraw[b-0bgazf4o4v] {
+    background: #e74c3c;
+}
+
+.history[b-0bgazf4o4v] {
+    max-height: 600px;
+    background: #fff;
+    color: #333;
+    padding: 15px;
+    overflow: auto;
+}
+
+.history h4[b-0bgazf4o4v] {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.row[b-0bgazf4o4v] {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.deposit-row[b-0bgazf4o4v] {
+    background: #dff3ea;
+    color: #2c7a57;
+}
+
+.withdraw-row[b-0bgazf4o4v] {
+    background: #fde2e2;
+    color: #a94442;
+}

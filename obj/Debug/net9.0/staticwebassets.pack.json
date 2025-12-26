@@ -1,0 +1,37 @@
+{
+  "Files": [
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSofHW_24W\\obj\\Debug\\net9.0\\scopedcss\\projectbundle\\CyberSofHW_24W.bundle.scp.css",
+      "PackagePath": "staticwebassets\\CyberSofHW_24W.zhfvuhp6bb.bundle.scp.css"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSofHW_24W\\wwwroot\\css\\site.css",
+      "PackagePath": "staticwebassets\\css\\site.css"
+    },
+    {
+      "Id": "C:\\Users\\chaua\\OneDrive\\Desktop\\WEB NET\\CyberSofHW_24W\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.CyberSofHW_24W.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.CyberSofHW_24W.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.build.CyberSofHW_24W.props",
+      "PackagePath": "build\\CyberSofHW_24W.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildMultiTargeting.CyberSofHW_24W.props",
+      "PackagePath": "buildMultiTargeting\\CyberSofHW_24W.props"
+    },
+    {
+      "Id": "obj\\Debug\\net9.0\\staticwebassets\\msbuild.buildTransitive.CyberSofHW_24W.props",
+      "PackagePath": "buildTransitive\\CyberSofHW_24W.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

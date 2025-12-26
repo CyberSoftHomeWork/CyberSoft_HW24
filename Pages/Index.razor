@@ -1,0 +1,115 @@
+﻿@page "/"
+
+<PageTitle>Wallet</PageTitle>
+
+<div class="wallet">
+    <div class="wallet-header">
+        <h2>My Wallet</h2>
+        <div class="balance">$@Balance.ToString("N2")</div>
+        <div class="subtitle">Total balance</div>
+
+        <div class="actions">
+            <button class="btn deposit" @onclick="() => Open(true)">Deposit</button>
+            <button class="btn withdraw" @onclick="() => Open(false)">Withdraw</button>
+        </div>
+    </div>
+
+    <div class="history">
+        <h4>Transaction History</h4>
+        <hr />
+        @foreach (Transaction t in Transactions)
+        {
+            <div class="row @(t.Type == "Deposit" ? "deposit-row" : "withdraw-row")">
+                <div>@t.Type</div>
+                <div>$@t.Amount</div>
+                <div style="text-align:right">@t.Time</div>
+            </div>
+        }
+    </div>
+
+
+    @if (ShowModal)
+    {
+        <ModalWallet Title="@ModalTitle" @bind-Amount="Amount" OnConfirm="Confirm" OnClose="Close">
+            @if (!string.IsNullOrEmpty(Error))
+            {
+                <div style="color:red;font-size:13px;margin-top:5px">@Error</div>
+            }
+        </ModalWallet>
+    }
+
+</div>
+
+@code {
+    //Kiểu dữ liệu lịch sử hoạt động, kiểu record không có nhu cầu sử lý logic như Class.
+    record Transaction(string Type, decimal Amount, string Time);
+    //Số tiền hiện có.
+    decimal Balance = 2499.73m;
+    //Số tiền muốn rút hoặc nạp.
+    decimal Amount;
+    //Cho phép ẩn hiện Modal nạp/rút tiền.
+    bool ShowModal;
+    //Biến báo nạp tiền. true: nạp tiền , flase: rút tiền.
+    bool IsDeposit;
+    //Biến báo lỗi.
+    string Error;
+
+    //Chuỗi dữ liệu hiển thị Title cho Modal.
+    string ModalTitle => IsDeposit ? "Deposit Money" : "Withdraw Money";
+
+    //Khởi tạo mảng lịch sử giao dịch.
+    List<Transaction> Transactions = new()
+{
+new("Deposit", 500, "19 Jan 3:00pm"),
+new("Withdraw", 200, "20 Jan 10:00am"),
+new("Withdraw", 200, "20 Jan 10:00am")
+};
+
+
+    //Hàm mở Modal.
+    void Open(bool deposit)
+    {
+        IsDeposit = deposit;
+        ShowModal = true;
+        Amount = 0;
+        Error = "";
+    }
+
+    //Hàm đóng Modal.
+    void Close() => ShowModal = false;
+
+
+    //Hàm xác nhận giao dịch.
+    void Confirm()
+    {
+        if (Amount <= 0) //Nếu số tiền giao dịch <= 0 . Hiện lỗi.
+        {
+            Error = "Amount must be greater than 0";
+            return;
+        }
+
+
+        if (!IsDeposit && Amount > Balance) //Nếu số tiền rút lớn hơn tiền hiện có. Hiện lỗi.
+        {
+            Error = "Insufficient balance";
+            return;
+        }
+
+        //Tính toán số tiền sau khi thực hiện giao dịch.
+        Balance += IsDeposit ? Amount : -Amount;
+
+
+        //Ghi lịch sử giao dịch.
+        Transactions.Insert(0,
+        new Transaction(
+        IsDeposit ? "Deposit" : "Withdraw",
+        Amount,
+        DateTime.Now.ToString("dd MMM hh:mmtt")
+        )
+        );
+
+        Close();
+    }
+
+
+}

@@ -1,0 +1,85 @@
+.wallet {
+    width: 420px;
+    margin: 40px auto;
+    background: #1f242b;
+    border-radius: 10px;
+    color: white;
+    overflow: hidden;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .35);
+}
+
+.wallet-header {
+    text-align: center;
+    padding: 25px;
+}
+
+.wallet-header h2 {
+    margin-bottom: 10px;
+}
+
+.balance {
+    font-size: 30px;
+    color: #f1c40f;
+    font-weight: bold;
+}
+
+.subtitle {
+    font-size: 13px;
+    opacity: .7;
+}
+
+.actions {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+.btn {
+    border: none;
+    padding: 8px 16px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.deposit {
+    background: #2ecc71;
+}
+
+.withdraw {
+    background: #e74c3c;
+}
+
+.history {
+    max-height: 600px;
+    background: #fff;
+    color: #333;
+    padding: 15px;
+    overflow: auto;
+}
+
+.history h4 {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    padding: 8px;
+    border-radius: 5px;
+    font-size: 14px;
+    margin-bottom: 6px;
+}
+
+.deposit-row {
+    background: #dff3ea;
+    color: #2c7a57;
+}
+
+.withdraw-row {
+    background: #fde2e2;
+    color: #a94442;
+}

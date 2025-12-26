@@ -1,0 +1,50 @@
+.backdrop[b-xgrrhrva8l] {
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, .6);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal[b-xgrrhrva8l] {
+    width: 300px;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.modal h3[b-xgrrhrva8l] {
+    margin-top: 0;
+    color: black;
+}
+
+.modal input[b-xgrrhrva8l] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 8px;
+}
+
+.actions[b-xgrrhrva8l] {
+    margin-top: 15px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.btn[b-xgrrhrva8l] {
+    padding: 6px 14px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.ok[b-xgrrhrva8l] {
+    background: #2ecc71;
+    color: white;
+}
+
+.cancel[b-xgrrhrva8l] {
+    background: #ccc;
+}

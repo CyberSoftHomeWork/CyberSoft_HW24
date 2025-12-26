@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\CyberSofHW_24W.props" />
+</Project>
